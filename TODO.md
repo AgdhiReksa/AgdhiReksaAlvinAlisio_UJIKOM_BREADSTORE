@@ -1,0 +1,1 @@
+- [ ] Modify the struk method in DetailPenjualanController.php to load the Penjualan model with relations and pass it as $penjualan to the view.
